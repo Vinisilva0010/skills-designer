@@ -27,6 +27,7 @@ i. **No cards, no bento — including catalog content.** Sites, effects, feature
 j. **Dark-area discipline.** A majority of chapters on dark fields **FAILS** unless the project's identity itself demands darkness (state why in the fingerprint). Color discipline is measured by area on screen, not by palette swatches in the brief.
 k. **Image honesty.** Each reference/product/chapter gets its own visual, or none — labeled as none. Recycling one render to illustrate several different references **FAILS**. Count distinct assets; duplicates do not count.
 l. **No split SaaS hero.** Pill badge + H1 + chips + two CTAs + media card on the right is forbidden. The first fold's protagonist is the living 3D actor/world, not a static image card beside text.
+m. **No glass-vitrine color, no dark card style — the owner hates it (2026-12-30).** Dark blue / navy glass panels, glassmorphism / vitrine surfaces in any hue, frosted translucent rounded rectangles floating over the scene: peak artificiality, instant **FAIL**. Same for the card style that rides with it: stacked dark rounded cards with green checkmarks, dark green "Allowed" / dark red "Blocked" decision cards, four-dark-card rows (PROPOSED / INSPECTED / DECIDED / SEALED and kin), dark glass data tables. It fits in very few occasions — assume yours is not one unless the user explicitly asks. Everything that pulls toward it is trash, and builders copy the trash: Gemini picked exactly this layer and built its failure out of it. Replacement surfaces: the project's own material (machined, cast, printed, woven, carved — whatever the fingerprint says), type set directly on the scene, engraved / stamped / physical plates that belong to the world, full-bleed fields. If information needs a container, the container is an object in the scene, not a glass card over it.
 
 If your environment cannot do WebGL (e.g. a canvas/sandbox with no 3D runtime), you must say so explicitly, then deliver the strongest film substitute it *can* do — image-sequence scrub, video-mask actor, generated-image parallax diorama — and name what is missing. Silently downgrading to SVG and presenting it as done is the exact failure this gate exists to prevent.
 
@@ -45,6 +46,7 @@ If your environment cannot do WebGL (e.g. a canvas/sandbox with no 3D runtime), 
 - **Majority-dark chapters** without identity justification; dark slate + one orange accent down the whole page.
 - **Recycled renders** illustrating multiple references; asset count inflated by duplicates.
 - **Split SaaS hero** (pill + H1 + chips + 2 CTAs + media card).
+- **Glass-vitrine / dark cards.** Dark blue/navy glass panels, glassmorphism in any color, frosted rounded rectangles over the scene, stacked dark checkmark cards, dark green/red decision cards, four-card rows. The owner named this the peak of artificiality (2026-12-30, screenshots of the approved Zanvexis build's worst points). Use project material surfaces, type on scene, engraved/physical plates, full-bleed fields instead (§0 m).
 - **Cloning an approved identity.** Copying a previous project's material/metaphor/object/palette/sequence — or any catalog site's identity verbatim — because it already worked once. Approved examples are proof of the bar, not templates to re-skin (§0.4).
 
 ### 0.2 Build order — scroll map before code
@@ -69,7 +71,7 @@ Print this before delivering. Every line needs **visible evidence**: a screensho
 | 4 | Rich, honest imagery | Distinct asset count (duplicates excluded); each reference has its own visual or is labeled none | PASS / FAIL |
 | 5 | Funnel teaching | One question answered per chapter, in order | PASS / FAIL |
 | 6 | Identity fingerprint unique (§0.4) | Material/metaphor/object/palette/sequence vs. every previous site | PASS / FAIL |
-| 7 | No cards/bento, no majority-dark, no split SaaS hero | Chapter-by-chapter field colors and layout forms | PASS / FAIL |
+| 7 | No cards/bento, no majority-dark, no split SaaS hero, no glass-vitrine/dark card style (§0 m) | Chapter-by-chapter field colors, layout forms, and container surfaces (material/plate/full-bleed, never frosted glass) | PASS / FAIL |
 | 8 | Zero forbidden easy paths (§0.1) | Named check against the list | PASS / FAIL |
 
 Scoring honesty: partial is partial. If 4 of 8 are partial, the score is not "8/8 PASS" — it is a rebuild. **Any FAIL or partial: rebuild. Do not deliver, do not explain why simple is better, do not call restraint a feature, and never print a PASS seal the screen contradicts.**
@@ -80,7 +82,7 @@ This skill's power is holding the same quality/spectacle bar while inventing a *
 
 **The fingerprint check (before building, printed in your output):** state the project's own five-part fingerprint — **material, metaphor, central object, palette, effect sequence** — then verify each part against (1) every worked example in `examples/worked-examples.md`, (2) every catalog site in `references/sites.md`, and (3) any site already built with this skill. If a visitor could mistake the new site for a previous one with the logo swapped, it is rejected: change the material and metaphor first, then the object, palette, and sequence follow.
 
-**Locked example — Zanvexis only.** The approved Zanvexis identity (2026-12-30, best site built with this skill so far): brass core + crystal central object morphing proposal → inspection → decision → proof, with its palette and chapter sequence. That fingerprint is **Zanvexis property**. Never reuse the brass-crystal object, its material pairing, its palette, or its morph sequence for any other project — not for a similar studio, not for a product, not "with different colors". Recoloring a spent identity is still cloning it.
+**Locked example — Zanvexis only.** The approved Zanvexis identity (2026-12-30, best site built with this skill so far): brass core + crystal central object morphing proposal → inspection → decision → proof, with its palette and chapter sequence. That fingerprint is **Zanvexis property**. Note the split verdict from the same day: the identity was approved, its glass layer was not — the dark glass proposal table, stacked dark checkmark cards, dark green/red decision cards, and four dark stage cards in that build were named horrible points (§0 m). Approval of a site never approves its glass cards; do not copy them even from the best example. Never reuse the brass-crystal object, its material pairing, its palette, or its morph sequence for any other project — not for a similar studio, not for a product, not "with different colors". Recoloring a spent identity is still cloning it.
 
 **Worked contrast:** a site for Aporia (non-custodial trust layer for AI agents) must change **totally** — different material, different metaphor drawn from how Aporia itself works, different central object, different palette, different sequence. It must clear the same §0 gate at the same bar; it must not look like Zanvexis, or like messier/chaingpt/b3/catizen, or like any example in this skill. If your Aporia concept could be described as "the Zanvexis site but for Aporia", start over.
 
@@ -145,7 +147,8 @@ Every build brief must state explicitly:
 ## 5. Banned generic
 
 - Generic dark dashboard, neon glow, dark punk, plain card grids, bento template, glass-card systems, aurora/galaxy shader hero, split-text hero as identity.
-- Majority-dark chapter stack, uniform reference/feature cards, nested panels, primitive-soup background 3D, recycled renders, split SaaS hero — §0 g–l, instant fail.
+- Dark blue/navy glass, glassmorphism/vitrine in any hue, frosted panels over the scene, dark rounded checkmark-card stacks, dark green/red decision cards, four-card rows — §0 m, owner-hated, instant fail. Containers are project material, engraved/physical plates, type on scene, full-bleed fields.
+- Majority-dark chapter stack, uniform reference/feature cards, nested panels, primitive-soup background 3D, recycled renders, split SaaS hero — §0 g–m, instant fail.
 - Magic UI / React Bits **default look** — they are raw material only, one supporting effect maximum, recolored/restyled (see `references/libraries.md`).
 - One effect repeated down the page; fade/slide-up on every section; marquee walls of logos as content; roadmap without dates; claims without proof numbers.
 - Scroll hijack that breaks precision, empty pinned transitions longer than a breath, text that becomes illegible mid-transition, hero with no title and no scroll cue.

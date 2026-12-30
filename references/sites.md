@@ -1,6 +1,6 @@
 # Reference Sites — Mechanisms Studied Live
 
-Studied by scrolling each site end to end, slowly, desktop. Mechanisms only — never copy assets, branding, mascots, or copy. Entries marked **pending** were not yet verified when this catalog was written; do not treat them as fact.
+Studied by scrolling each site end to end, slowly, desktop. Mechanisms only — never copy assets, branding, mascots, or copy.
 
 ## messier.app — continuous camera flight through one universe
 
@@ -66,10 +66,13 @@ Studied by scrolling each site end to end, slowly, desktop. Mechanisms only — 
 - **Weak:** genuinely heavy — canvas timed out captures, images undecodable mid-scroll, jumping to top does not reset (sphere stays giant for seconds; animation state chases scroll with lag); no progress/chapter indicator during the pinned story, scene titles flash past at normal scroll speed; hidden game nearly undiscoverable until the final quote explains it; second half is standard 2024–26 crypto/AI vocabulary; concrete explanation arrives late and shallow (jargon, no numbers, no product screens).
 - **Steal:** morph-without-cut storytelling, freeze-into-diagram payoff, three-color discipline, dither grain, bookend object, sheets after canvas. **Avoid:** performance debt, narration that flashes, hidden interaction.
 
-## catizen.ai — camera/zoom/3D scroll game *(pending verification)*
+## catizen.ai — real-time 3D island; scroll scrubs one camera trajectory
 
-- **Status:** study pending when this catalog was written. Owner's description: crazy scroll game, seems like camera + zoom + 3D.
-- **Do not invent details.** Verify live: pinned canvas vs. parallax layers vs. image sequence, per-section teaching, performance cost; then replace this entry.
+- **Mechanism (verified):** real-time WebGL canvas pinned fullscreen behind the content; scroll scrubs one continuous camera trajectory. Not an image sequence, not 2D parallax. Evidence: idle animation with the page stopped (cats walk, coin spins), arbitrary continuous camera positions, real depth of field. Lerp smoothing on the camera; text panels only appear when the camera settles at a stop (~8 stops); side dot rail with a cat icon marks progress.
+- **Journey:** sky/clouds → paper-plane flight → floating cat-head island diorama in clay/matte vinyl. Each product is a building on the island: café game tower cup, arcade handheld console, task blocks, vault launch pool with maneki, AI teapot tower. The text panel inherits its building's color.
+- **Signature:** the 3D world is the information architecture — the island is a navigable index; where you are in space is which product you are reading about.
+- **Weak/heavy:** long empty flight/zoom stretches; panels vanish while scrolling, so a section is easy to skip entirely; stats stuck at 0; no real gameplay or proof behind the diorama; Mario/Switch derivative language; flat logo-wall ending; heavy GPU/battery cost and real mobile risk.
+- **Steal:** world-as-index (place = product), panel color inherited from its 3D object, panels that wait for the camera to settle, dot rail as map position. **Avoid:** empty flight longer than the information, content that disappears mid-scroll, diorama without playable/provable product, shipping this class without a mobile fallback.
 
 ## nullmask.io — everything code-drawn; scroll = reveal/hide
 

@@ -33,11 +33,11 @@ The core lesson behind this repo: **each scroll should be a different scene, and
 - **meet48.com** — scroll pilots a camera through a pre-rendered city flythrough (wireframe blueprint → rendered city); spectacular, very heavy.
 - **overflow.sui.io** — color discipline: many hues coexist because each color has one job and a limited area.
 - **b3.fun** — one object morphs without a cut: sphere → logo → extruded block → server body → orbit rails → loop diagram.
-- **catizen.ai** — camera/zoom/3D scroll game. *(Study pending verification.)*
+- **catizen.ai** — real-time WebGL island diorama; scroll scrubs one camera trajectory through ~8 stops, each product is a building, panel color inherits the building.
 - **nullmask.io** — everything code-drawn (SVG/CSS/canvas, zero HTML images): keyhole reveal, lime pulse, spotlight finale.
 
 ## Real vs. mock
 
-- **Real:** the site mechanisms in `references/sites.md` were studied live by scrolling each site end to end (except the one marked pending). Library repos, licenses, and install commands in `references/libraries.md` were verified against their READMEs on 2026-12-30.
-- **Mock / pending:** the catizen.ai entry is marked pending and must not be treated as verified. No assets, branding, or copy from any reference site may be reused — mechanisms only.
+- **Real:** the site mechanisms in `references/sites.md` were studied live by scrolling each site end to end. Library repos, licenses, and install commands in `references/libraries.md` were verified against their READMEs on 2026-12-30.
+- **Mock / pending:** nothing in the catalog is pending. No assets, branding, or copy from any reference site may be reused — mechanisms only.
 - **Limits:** this skill chooses and directs; it does not guarantee taste. The visual gate (real screenshots, looked at and fixed) is what keeps the output from becoming generic.

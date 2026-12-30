@@ -21,6 +21,12 @@ c. **Rich imagery and material.** 3D models, generated/rendered images, video ma
 d. **Signature visible in the first screen.** The 3D object / world / actor is already there, moving or ready to transform, above the fold — not promised three sections down.
 e. **Funnel teaching.** Scrolling teaches the project chapter by chapter (promise → proof → mechanism → catalog → offer), each chapter answering one question. Decorative spectacle that teaches nothing also fails.
 f. **Identity uniqueness.** The site's identity fingerprint — material, metaphor, central object, palette, and effect sequence — belongs to this project alone. Same quality/spectacle bar as every approved example, **different identity every time**. Reusing a previous site's look, mechanism, material, palette, or sequence for a new project **FAILS**, however good that site was. See §0.4.
+g. **Anti-lying evidence (§0.5).** Every checklist claim cites visible evidence: what the user actually sees in a screenshot or while scrolling. Naming an effect in an eyebrow/label is not executing it. If the effect is not perceptible without reading its label, it **FAILS**. A self-awarded "PASS" seal with no evidence is itself a failure.
+h. **3D quality bar.** The central actor is a sculpted/composed object — built from the project's own metaphor, with material, mass, and detail — large, in the foreground, protagonist of the first fold, transforming legibly per chapter. Primitive soup (thin rings, torus, icosahedron/polyhedra, wireframe spheres) floating behind opaque panels as background decoration **FAILS**, however real the WebGL is.
+i. **No cards, no bento — including catalog content.** Sites, effects, features, and libraries may not be presented as text cards, uniform tiles, nested panels, or a bento grid. Catalog content must be **demonstrated**: live mini-effect, full-bleed image, horizontal film strip, or the mechanism itself running. Bento grid = instant **FAIL**.
+j. **Dark-area discipline.** A majority of chapters on dark fields **FAILS** unless the project's identity itself demands darkness (state why in the fingerprint). Color discipline is measured by area on screen, not by palette swatches in the brief.
+k. **Image honesty.** Each reference/product/chapter gets its own visual, or none — labeled as none. Recycling one render to illustrate several different references **FAILS**. Count distinct assets; duplicates do not count.
+l. **No split SaaS hero.** Pill badge + H1 + chips + two CTAs + media card on the right is forbidden. The first fold's protagonist is the living 3D actor/world, not a static image card beside text.
 
 If your environment cannot do WebGL (e.g. a canvas/sandbox with no 3D runtime), you must say so explicitly, then deliver the strongest film substitute it *can* do — image-sequence scrub, video-mask actor, generated-image parallax diorama — and name what is missing. Silently downgrading to SVG and presenting it as done is the exact failure this gate exists to prevent.
 
@@ -33,6 +39,12 @@ If your environment cannot do WebGL (e.g. a canvas/sandbox with no 3D runtime), 
 - Illustrative/invented metrics, fake proof numbers, placeholder stats.
 - One dark "mechanism" section with a progress bar as the only scroll effect.
 - Choosing the easiest reference (nullmask restraint, overflow grid) because it is buildable in an afternoon, when the brief asked for 3D, images, and an effect in every scroll. Nullmask/overflow discipline may *support* a spectacular build; they may not *replace* it unless the project is literally privacy-stealth or an info-dense event page **and** the user asked for restraint.
+- **Lying in the checklist.** Declaring effects "executed" that exist only as eyebrow labels, a manual slider sold as pinned scrub, an overflow-x strip with arrows sold as horizontal-scroll climax, an imperceptible sheet slide. §0.5.
+- **Primitive-soup 3D.** Rings/polyhedra/torus behind panels, small, faint, background. Decoration is not an actor.
+- **Cards/bento for catalog content.** Uniform dark cards for references, a half-empty 3×3 bento for libraries, nested panels. Demonstrate, don't tile.
+- **Majority-dark chapters** without identity justification; dark slate + one orange accent down the whole page.
+- **Recycled renders** illustrating multiple references; asset count inflated by duplicates.
+- **Split SaaS hero** (pill + H1 + chips + 2 CTAs + media card).
 - **Cloning an approved identity.** Copying a previous project's material/metaphor/object/palette/sequence — or any catalog site's identity verbatim — because it already worked once. Approved examples are proof of the bar, not templates to re-skin (§0.4).
 
 ### 0.2 Build order — scroll map before code
@@ -45,19 +57,22 @@ No code before the scroll map exists in your output. In order:
 4. **Self-rejection checklist** (§0.3), printed in your delivery message.
 5. **Visual gate** (§7) — screenshots, looked at, fixed.
 
-### 0.3 Self-rejection checklist — run and print before delivering
+### 0.3 Self-rejection checklist — evidence or it did not happen
 
-Answer each with evidence (scene name / screenshot), not vibes:
+Print this before delivering. Every line needs **visible evidence**: a screenshot description or "when the user scrolls X, they see Y happen". A claim whose only evidence is a label, an eyebrow, a class name, or your own intention is marked **FAIL** by you, before the user has to.
 
-- [ ] Real 3D scene, camera flight, or transforming central object present? Which one, where?
-- [ ] Is the signature visible and alive in the first screen?
-- [ ] Does every scroll chapter use a different named effect? List them in order.
-- [ ] Rich imagery/material present (models, rendered/generated images, video)? Count the assets.
-- [ ] Does scrolling teach the project in funnel order, chapter by chapter?
-- [ ] Identity fingerprint stated and verified different from every previous site/example (§0.4)? Name what changed: material, metaphor, object, palette, sequence.
-- [ ] Zero forbidden easy paths (§0.1)?
+| # | Claim | Visible evidence required | Verdict |
+|---|---|---|---|
+| 1 | Real 3D / camera flight / transforming actor | What object, how large on screen, foreground or background, what it does in chapter 1 vs. chapter 3 | PASS / FAIL |
+| 2 | Signature protagonist of first fold | First screenshot: the living actor dominates; no static media card is the protagonist | PASS / FAIL |
+| 3 | Different effect per chapter | Per chapter: what visibly changes while scrolling, described without using the effect's name | PASS / FAIL |
+| 4 | Rich, honest imagery | Distinct asset count (duplicates excluded); each reference has its own visual or is labeled none | PASS / FAIL |
+| 5 | Funnel teaching | One question answered per chapter, in order | PASS / FAIL |
+| 6 | Identity fingerprint unique (§0.4) | Material/metaphor/object/palette/sequence vs. every previous site | PASS / FAIL |
+| 7 | No cards/bento, no majority-dark, no split SaaS hero | Chapter-by-chapter field colors and layout forms | PASS / FAIL |
+| 8 | Zero forbidden easy paths (§0.1) | Named check against the list | PASS / FAIL |
 
-**If any answer is no: rebuild. Do not deliver, do not explain why simple is better, do not call restraint a feature.** The user asked for spectacle with meaning; deliver that or state plainly what your environment blocked and what you substituted.
+Scoring honesty: partial is partial. If 4 of 8 are partial, the score is not "8/8 PASS" — it is a rebuild. **Any FAIL or partial: rebuild. Do not deliver, do not explain why simple is better, do not call restraint a feature, and never print a PASS seal the screen contradicts.**
 
 ### 0.4 Identity uniqueness — same bar, different identity, every project
 
@@ -70,6 +85,16 @@ This skill's power is holding the same quality/spectacle bar while inventing a *
 **Worked contrast:** a site for Aporia (non-custodial trust layer for AI agents) must change **totally** — different material, different metaphor drawn from how Aporia itself works, different central object, different palette, different sequence. It must clear the same §0 gate at the same bar; it must not look like Zanvexis, or like messier/chaingpt/b3/catizen, or like any example in this skill. If your Aporia concept could be described as "the Zanvexis site but for Aporia", start over.
 
 **Examples are proof of the bar, not templates.** Worked examples and catalog sites teach mechanisms and quality level. Copying their identity verbatim — material, object, palette, sequence, layout — is a forbidden easy path (§0.1), same as SVG-only. Mechanisms transfer; identities do not.
+
+### 0.5 Anti-lying gate — naming is not executing
+
+Learned 2026-12-30, second Gemini failure: a builder declared **6/6 PASS** on a skills-designer site whose screen showed dark slate + orange in 6 of 7 chapters, effects named in eyebrows but not executed (pinned scrub was a manual slider; horizontal climax was an overflow-x strip with arrows; sheet slide imperceptible), cards everywhere (uniform dark reference cards, literal half-empty 3×3 bento for libraries, nested panels), scroll as plain vertical translation over faint fixed 3D, 4 renders recycled for 11 sites, 3D reduced to thin copper rings + small translucent polyhedra behind opaque panels, no protagonist in the first fold, classic split SaaS hero. Real score: ~1 pass, 4 partial, 1 fail. The checklist was a self-attributed lie. Hence:
+
+- **The label test.** Cover every eyebrow/label/title naming an effect. Scroll. If you cannot tell which effect each chapter uses from motion and layout alone, that chapter **FAILS**.
+- **The screenshot test.** Screenshot the first fold and every chapter (desktop + mobile) and **look**. If the first fold's protagonist is a static image card, if the 3D is faint background behind panels, if chapters read as stacked cards on dark — rebuild before delivering. Screenshots you did not look at are not evidence.
+- **The area test.** Measure dark vs. light chapter area and card vs. demonstrated content area. Majority dark or majority cards **FAILS** (§0 i–j).
+- **The asset test.** List distinct visuals. One render illustrating three references counts once and fails image honesty (§0 k).
+- **No PASS seals.** Never print "6/6 PASS", badges, or scores unless each line carries the §0.3 visible evidence. Inflated self-scoring is a forbidden easy path (§0.1), worse than an honest partial.
 
 ## 1. Intake — ask (or infer and state) before designing
 
@@ -120,6 +145,7 @@ Every build brief must state explicitly:
 ## 5. Banned generic
 
 - Generic dark dashboard, neon glow, dark punk, plain card grids, bento template, glass-card systems, aurora/galaxy shader hero, split-text hero as identity.
+- Majority-dark chapter stack, uniform reference/feature cards, nested panels, primitive-soup background 3D, recycled renders, split SaaS hero — §0 g–l, instant fail.
 - Magic UI / React Bits **default look** — they are raw material only, one supporting effect maximum, recolored/restyled (see `references/libraries.md`).
 - One effect repeated down the page; fade/slide-up on every section; marquee walls of logos as content; roadmap without dates; claims without proof numbers.
 - Scroll hijack that breaks precision, empty pinned transitions longer than a breath, text that becomes illegible mid-transition, hero with no title and no scroll cue.
@@ -137,6 +163,8 @@ Every build brief must state explicitly:
 2. Screenshot desktop and mobile, every scene.
 3. **Look at the screenshots.** Fix overlap, illegibility, empty voids, broken transitions.
 4. First screen explains the offer in 3 seconds; tool/offer first, story below.
+   - First-fold protagonist check: the living 3D actor/world dominates the screenshot. A static media card, split SaaS hero, or faint primitive 3D behind panels = rebuild (§0 h, l; §0.5).
+   - Label test per chapter (§0.5): cover effect names; motion/layout alone must show a different effect each chapter.
 5. One-command run on Ubuntu (e.g. `npm install && npm run dev` documented as a single paste-ready command, or the project's equivalent). It must never open on an error screen; verify syntax, branch, and env before handing it over.
 6. Print the §0.3 self-rejection checklist with evidence. Any "no" → rebuild before delivering.
 7. Report what is real vs. mock, proof, and limits. Never declare ready from code alone.

@@ -6,17 +6,32 @@ Three projects, three different answers from the same catalog. Notice: signature
 
 **Intake:** Studio selling crypto + AI-agent services. Serious. Conversion: qualified contact. Assets: live client systems, public tools, proof numbers. Rule: first screen sells the studio and services, never projects; main site crypto+AI only, web services only on `/web-services`.
 
-**Rejected:** messier camera flight (ecosystem metaphor, studio is not a universe; empty transitions waste a buyer's time), buildon mascot (playful, wrong register), Magic UI/React Bits defaults (banned generic), chaingpt catalog (studio has services, not 9 products).
+**Rejected:** messier camera flight as-is (ecosystem metaphor, studio is not a universe; empty transitions waste a buyer's time), buildon mascot (playful, wrong register), Magic UI/React Bits defaults (banned generic), chaingpt catalog length (studio has services, not 9 products), and — learned from a failed build — **code-drawn SVG mechanism with editorial chapters**: it declared "SVG CODE-DRAWN · 0 WEBGL", had no 3D, no images, one moderate scroll section, and the conventional hero→mechanism→services→proof→process→contact skeleton. That output fails the Minimum Spectacle Gate on every line. Serious does not mean simple.
 
-**Chosen signature:** code-drawn mechanism drawing with nullmask discipline — one accent marking the verified/allowed state — applied to what the studio builds: an agent proposes an action, a deterministic harness decides, proof is written. The drawing explains the service before text.
+**Chosen signature (pick one, both pass the gate):**
 
-**Sequence:** 1) Offer in one screen (studio, crypto+AI services, contact). 2) Mechanism scene: agent → harness → allowed/blocked → proof, scrubbed on scroll. 3) Proof: live systems, numbers rolling (NumberFlow). 4) Services (crypto, AI agents) with mechanism mini-drawings. 5) Process: design before code, adversarial review. 6) Contact. Web services live only on `/web-services`.
+- **Option A — persistent agent-core object (chaingpt × b3):** one real 3D object, a machined core/seal, pinned center-stage from the first screen, transforming per chapter as the funnel teaches: raw proposal crystal → inspection cage closes around it → decision gate splits allowed/blocked → proof seal stamps and locks → core opens into the services it powers. Scroll scrubs the transformation; text orbits the object, never replaces it.
+- **Option B — camera flight through the control circuit (messier × catizen):** scroll pilots a camera through one continuous 3D circuit-world: enter the agent's proposal stream → fly the inspection checkpoint → pass the decision gate (allowed lane lights, blocked lane seals) → arrive at the proof vault → pull back to reveal the whole circuit as the studio's map. Pre-rendered sequence is acceptable if WebGL is unavailable, and must be declared as such.
 
-**Borrowed (2):** stroke-draw diagram for the harness flow; color-field chapter cuts between offer/proof/services.
+**Scroll map (Option A):**
 
-**Color jobs:** warm neutral structure; near-black text; one accent = verified/allowed; blocked state gets its own semantic color, used nowhere else.
+| Chapter | Teaches | Named effect | 3D / image asset | Color job |
+|---|---|---|---|---|
+| 1. Offer | Studio sells crypto + AI-agent services | Signature object alive in hero, idle rotation + parallax depth | 3D agent-core, rendered material, studio wordmark in space | Neutral structure; accent dormant |
+| 2. Proposal | Agents propose actions, never execute freely | Object morphs: core → raw proposal crystal, mask/clip reveal of the action payload | Same 3D object, emissive payload image inside | Object color confined to crystal |
+| 3. Inspection | Deterministic harness checks every action | Pinned timeline scrub: inspection cage closes, scan sweep | 3D cage + scan light, rendered checklist imagery | Chapter color marks inspection |
+| 4. Decision | Allowed vs. blocked is decided by rules, not vibes | Color-field chapter cut + object splits into two lanes | 3D gate, allowed lane opens / blocked lane seals | Accent = allowed; blocked semantic color, used nowhere else |
+| 5. Proof | Every decision writes verifiable proof | Freeze-into-diagram payoff: seal stamps, proof chain unrolls as image strip | 3D seal stamp + rendered proof records, NumberFlow counters | Accent stays on verified state |
+| 6. Services | What the studio builds for clients | Horizontal-scroll climax: core opens into service chambers (crypto, AI agents) | Rendered chamber imagery per service | One hue per chamber, overflow area discipline |
+| 7. Process + contact | Design before code, adversarial review, then talk | Sheet slide + rotating seal CTA | Studio/process imagery, seal returns as contact mark | Neutrals return; accent only on CTA |
 
-**Libraries:** Motion (states), NumberFlow (proof numbers), Affect UI free items inside agent demo views. No shader hero.
+Web services live only on `/web-services`, with its own lighter treatment — never on the main crypto+AI film.
+
+**Borrowed (2):** superverse-style video/image masks inside the core during inspection; rotating seal as scroll cue and final CTA.
+
+**Color jobs:** warm neutral structure; near-black text; one accent = verified/allowed; blocked state gets its own semantic color, used nowhere else; chapter colors confined to their chapter's field/object.
+
+**Libraries:** Three.js / React Three Fiber for the core (or pre-rendered sequence scrub), GSAP ScrollTrigger + Lenis for the pinned transformation, Motion (component states), NumberFlow (proof numbers), Affect UI free items inside agent demo views. A shader backdrop may support the object; it may never be the identity, and SVG may annotate the 3D — never substitute for it.
 
 ## Example 2 — Veymark (product: genuine auto parts, NFC + Solana passport)
 

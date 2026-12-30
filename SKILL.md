@@ -1,6 +1,6 @@
 ---
 name: designer-skill
-description: Choose and direct the perfect site approach for a project — scroll-film mechanism, effect sequence, color jobs, and component libraries — from a catalog of studied reference sites. Use whenever someone asks to create, redesign, or art-direct a website, landing page, portfolio, product site, hackathon/event page, or playful project site.
+description: Choose and direct the perfect site approach for a project — mandatory 3D/image-rich scroll film with a different effect in every scroll chapter, color jobs, and component libraries — from a catalog of studied reference sites. Use whenever someone asks to create, redesign, or art-direct a website, landing page, portfolio, product site, hackathon/event page, or playful project site. Simple editorial/SVG-only output fails this skill's Minimum Spectacle Gate.
 ---
 
 # Designer Skill — Describe the Project, Get the Perfect Site Approach
@@ -9,12 +9,59 @@ You are the art director. The user describes the project; you choose the approac
 
 Read before choosing: `references/sites.md` (mechanisms), `references/effects.md` (vocabulary), `references/choosing.md` (project type → approach + mixing rules), `references/libraries.md` (raw material).
 
+---
+
+## ⛔ MINIMUM SPECTACLE GATE — READ FIRST, NO EXCEPTIONS
+
+This skill exists because the user supplied a pile of spectacular reference sites (3D camera flights, morphing objects, image-rich scroll films) and demanded that level. A clean, simple, editorial page is a **failure of this skill**, not a tasteful interpretation of it. The deliverable is **REJECTED** unless **ALL** of the following are true:
+
+a. **Real 3D or film.** A real 3D scene (WebGL / Three.js / React Three Fiber) **OR** a pre-rendered / image-sequence camera flight scrubbed by scroll **OR** a persistent central object that visibly transforms per chapter. An SVG diagram alone **FAILS**. CSS shapes alone **FAIL**. "Code-drawn" is a supporting technique, never the whole show.
+b. **Every scroll chapter has a DIFFERENT named effect** from `references/effects.md`, listed in the scroll map (§0.2) before building. Fade/slide-up repeated, or one mechanism section with stages, **FAILS**.
+c. **Rich imagery and material.** 3D models, generated/rendered images, video masks, photographic or rendered textures — the page must look made of stuff, not of text. Text + SVG lines + grid **FAILS**. No photos/images at all **FAILS**.
+d. **Signature visible in the first screen.** The 3D object / world / actor is already there, moving or ready to transform, above the fold — not promised three sections down.
+e. **Funnel teaching.** Scrolling teaches the project chapter by chapter (promise → proof → mechanism → catalog → offer), each chapter answering one question. Decorative spectacle that teaches nothing also fails.
+
+If your environment cannot do WebGL (e.g. a canvas/sandbox with no 3D runtime), you must say so explicitly, then deliver the strongest film substitute it *can* do — image-sequence scrub, video-mask actor, generated-image parallax diorama — and name what is missing. Silently downgrading to SVG and presenting it as done is the exact failure this gate exists to prevent.
+
+### 0.1 Forbidden easy paths (instant rejection)
+
+- Code-drawn SVG as the only visual system; declaring "0 WebGL" / "no images" as a virtue.
+- Editorial chapters with numbered navigation (01 / 02 / 03…) as the main idea.
+- The conventional skeleton hero → mechanism → services → proof → process → contact form, dressed in nice type. That skeleton is what every template already does.
+- Off-white / black / one-accent editorial restraint presented as art direction.
+- Illustrative/invented metrics, fake proof numbers, placeholder stats.
+- One dark "mechanism" section with a progress bar as the only scroll effect.
+- Choosing the easiest reference (nullmask restraint, overflow grid) because it is buildable in an afternoon, when the brief asked for 3D, images, and an effect in every scroll. Nullmask/overflow discipline may *support* a spectacular build; they may not *replace* it unless the project is literally privacy-stealth or an info-dense event page **and** the user asked for restraint.
+
+### 0.2 Build order — scroll map before code
+
+No code before the scroll map exists in your output. In order:
+
+1. **Scroll map table** — one row per chapter: `chapter → what it teaches → named effect (from effects.md) → 3D/image/video asset → color job`. Every row's effect must differ from the row above. If you cannot fill the asset column with real 3D/images/video, stop and fix the concept — do not proceed to code.
+2. **Assets** — build/generate/source the 3D models, rendered images, or video the map demands.
+3. **Code** — implement chapter by chapter against the map.
+4. **Self-rejection checklist** (§0.3), printed in your delivery message.
+5. **Visual gate** (§7) — screenshots, looked at, fixed.
+
+### 0.3 Self-rejection checklist — run and print before delivering
+
+Answer each with evidence (scene name / screenshot), not vibes:
+
+- [ ] Real 3D scene, camera flight, or transforming central object present? Which one, where?
+- [ ] Is the signature visible and alive in the first screen?
+- [ ] Does every scroll chapter use a different named effect? List them in order.
+- [ ] Rich imagery/material present (models, rendered/generated images, video)? Count the assets.
+- [ ] Does scrolling teach the project in funnel order, chapter by chapter?
+- [ ] Zero forbidden easy paths (§0.1)?
+
+**If any answer is no: rebuild. Do not deliver, do not explain why simple is better, do not call restraint a feature.** The user asked for spectacle with meaning; deliver that or state plainly what your environment blocked and what you substituted.
+
 ## 1. Intake — ask (or infer and state) before designing
 
 1. **What is it?** Serious or playful? Crypto / AI / tool / portfolio / game / event?
 2. **Who is it for, and what should they do?** Buy, book, install, join, apply, trust, play? The conversion goal decides the funnel order.
 3. **What is the mechanism of the product itself?** The signature visual must come from how the product works (a seal, an orbit, a keyhole, a morph), not from decoration.
-4. **What assets exist?** Logo shape, mascot, product photos, live demo, real numbers, proof (transactions, users, partners). A strong logo/mascot can become the actor (superverse ribbon, buildon lion, b3 logo-object). No assets → code-drawn material (nullmask) or typography as material (overflow).
+4. **What assets exist?** Logo shape, mascot, product photos, live demo, real numbers, proof (transactions, users, partners). A strong logo/mascot can become the actor (superverse ribbon, buildon lion, b3 logo-object). No assets → you must **create** them: model the central object in 3D, generate/render imagery, or shoot a pre-rendered sequence. "No assets, so SVG lines" is a forbidden easy path (§0.1), not an answer.
 5. **What must the first screen sell?** A studio sells the studio and services, never its projects. A product sells the product. A tool puts the tool first, story below.
 6. **Constraints:** deadline, stack (React/Next/TypeScript assumed), performance on weak phones, languages.
 
@@ -29,8 +76,8 @@ Pick exactly one signature; everything else supports it.
 - **Persistent central object transforming per chapter** (chaingpt.org) → when there is a catalog of products/features to teach in funnel order: promise → credibility → catalog → cases → architecture → price → token/CTA → FAQ.
 - **Brand shape as actor on a pinned timeline** (superverse.co) → when the logo shape is distinctive enough to split, mask video, multiply, and reunite.
 - **Mascot reenacted everywhere** (buildon.online) → playful/meme/game projects. One mascot, infinite situations; humor is visual, copy stays straight.
-- **Code-drawn reveal/hide** (nullmask.io) → privacy/security/stealth products; SVG/CSS/canvas only, one accent color marking the protected state.
-- **Color-system grid** (overflow.sui.io) → hackathons/events/info-dense pages where many categories need many colors without mess.
+- **Code-drawn reveal/hide** (nullmask.io) → **only** when the project is literally privacy/security/stealth **and** restraint was requested; even then it must pass the Minimum Spectacle Gate (a transforming 3D/film actor, rich material, different effect per chapter) — nullmask discipline is the accent system, not an excuse for an SVG-only page.
+- **Color-system grid** (overflow.sui.io) → hackathons/events/info-dense pages where many categories need many colors without mess; color discipline supports the film, it does not replace the 3D/image actor.
 - **Tool first, story below** → dashboards, demos, agent tools: primary action/data in the first viewport; scroll-film only below or beside the tool.
 
 Then sequence the scenes as a funnel that teaches: promise with examples of use → credibility/proof → how it works (mechanism drawing) → catalog/parts → architecture/how it connects → price/offer → FAQ → community/CTA. Resequence freely; the order must match what this visitor needs to understand next.
@@ -51,6 +98,7 @@ Every build brief must state explicitly:
 - **Palette with a job per color** (structure / chapter / object / protected-state accent).
 - **Typography:** heavy, readable display type; outline vs. filled alternation if used; body type that stays legible mid-transition.
 - **Signature visual mechanism** (the one from §2) and the effect sequence, scene by scene, each scene naming what it teaches.
+- **Scroll map table** (§0.2): chapter → teaches → named effect → 3D/image/video asset → color job. Written before code, shown in output.
 - **Banned list** (see §5) restated for this project.
 
 ## 5. Banned generic
@@ -74,7 +122,8 @@ Every build brief must state explicitly:
 3. **Look at the screenshots.** Fix overlap, illegibility, empty voids, broken transitions.
 4. First screen explains the offer in 3 seconds; tool/offer first, story below.
 5. One-command run on Ubuntu (e.g. `npm install && npm run dev` documented as a single paste-ready command, or the project's equivalent). It must never open on an error screen; verify syntax, branch, and env before handing it over.
-6. Report what is real vs. mock, proof, and limits. Never declare ready from code alone.
+6. Print the §0.3 self-rejection checklist with evidence. Any "no" → rebuild before delivering.
+7. Report what is real vs. mock, proof, and limits. Never declare ready from code alone.
 
 ## 8. Libraries are raw material
 

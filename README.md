@@ -4,9 +4,36 @@ A reusable design skill for anyone building a website with an AI agent (Claude, 
 
 The core lesson behind this repo: **each scroll should be a different scene, and scrolling should teach the project.** Effect for effect's sake is banned. Every scene answers one question about the project, in funnel order.
 
+## ⚠️ Warning — paste the demand, not just the link
+
+Handing an agent this repo link alone is **not enough**: tested live, a builder given only the link produced a simple editorial page with zero 3D, no images, and one moderate scroll section — the exact opposite of the references in this catalog. The skill now opens with a **Minimum Spectacle Gate** (real 3D or camera flight, a different named effect in every scroll chapter, rich imagery, signature in the first screen, funnel teaching) and a self-rejection checklist the builder must print. Use the copy-paste prompt below so the gate is forced, not hoped for:
+
+```text
+Use the skill in this repo: https://github.com/Vinisilva0010/skills-designer
+Read SKILL.md and all references before proposing anything.
+
+My project: [name + what it is + who it is for + what the visitor should do]
+
+Non-negotiable, from the skill's Minimum Spectacle Gate:
+- Real 3D (WebGL/Three.js) OR a pre-rendered/image-sequence camera flight OR a
+  persistent central object transforming per chapter. SVG-only FAILS.
+- Every scroll chapter a DIFFERENT named effect from references/effects.md.
+- Rich imagery/material: 3D models, rendered/generated images, video masks.
+  Text + SVG + grid FAILS. No images FAILS.
+- Signature visible and alive in the first screen.
+- Scrolling teaches the project in funnel order.
+- No editorial numbered chapters, no hero→sections→form skeleton, no declaring
+  "0 WebGL" as a virtue, no invented metrics.
+
+Build order: first show me the scroll map table (chapter → teaches → effect →
+3D/image asset → color job), then assets, then code. Before delivering, print
+the self-rejection checklist from SKILL.md §0.3 with evidence. If any answer is
+no, rebuild — do not deliver simple and call it tasteful.
+```
+
 ## How to use
 
-1. Give your agent this repo (or point it at `SKILL.md`).
+1. Give your agent this repo (or point it at `SKILL.md`) **with the prompt above**.
 2. Describe the project in plain words: what it is, who it is for, serious or playful, what the visitor should do at the end, what assets exist (logo, mascot, product, demo, numbers, proof).
 3. The agent runs the intake in `SKILL.md`, picks **one signature mechanism** from `references/sites.md` + `references/effects.md`, borrows at most two secondary effects, assigns every color a job, and writes an explicit art direction before any code.
 4. The agent builds, then passes the **visual gate**: open the real interface in a browser, screenshot desktop and mobile, look at them, fix layout — before declaring done.

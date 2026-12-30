@@ -30,7 +30,7 @@ The core lesson behind this repo: **each scroll should be a different scene, and
 - **superverse.co** — one pinned timeline; the brand ribbon is the actor (outline → fill → split → video mask → triplicate → reunite).
 - **buildon.online** — playful: one mascot reenacted everywhere, drag strip, marquees, one horizontal-scroll climax.
 - **chaingpt.org** — persistent central 3D object transforming per chapter; scroll teaches in funnel order.
-- **meet48.com** — super-3D city entry on scroll. *(Study pending; camera-flythrough mechanism is a labeled hypothesis.)*
+- **meet48.com** — scroll pilots a camera through a pre-rendered city flythrough (wireframe blueprint → rendered city); spectacular, very heavy.
 - **overflow.sui.io** — color discipline: many hues coexist because each color has one job and a limited area.
 - **b3.fun** — one object morphs without a cut: sphere → logo → extruded block → server body → orbit rails → loop diagram.
 - **catizen.ai** — camera/zoom/3D scroll game. *(Study pending verification.)*
@@ -38,6 +38,6 @@ The core lesson behind this repo: **each scroll should be a different scene, and
 
 ## Real vs. mock
 
-- **Real:** the site mechanisms in `references/sites.md` were studied live by scrolling each site end to end (except the three marked pending). Library repos, licenses, and install commands in `references/libraries.md` were verified against their READMEs on 2026-12-30.
-- **Mock / pending:** metropolisworld.io, meet48.com, and catizen.ai entries are marked pending and must not be treated as verified. No assets, branding, or copy from any reference site may be reused — mechanisms only.
+- **Real:** the site mechanisms in `references/sites.md` were studied live by scrolling each site end to end (except the two marked pending). Library repos, licenses, and install commands in `references/libraries.md` were verified against their READMEs on 2026-12-30.
+- **Mock / pending:** metropolisworld.io and catizen.ai entries are marked pending and must not be treated as verified. No assets, branding, or copy from any reference site may be reused — mechanisms only.
 - **Limits:** this skill chooses and directs; it does not guarantee taste. The visual gate (real screenshots, looked at and fixed) is what keeps the output from becoming generic.

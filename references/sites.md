@@ -39,11 +39,13 @@ Studied by scrolling each site end to end, slowly, desktop. Mechanisms only — 
 - **Weak:** heavy — scroll stalled/timed out in the solutions section, images failed to decode; nine screens in the same mold tire; descriptions are slogans without real interface demos; second half repeats carousels/marquee social proof (64 cases nobody reads); ecosystem diagram text hides behind nodes; token section is generic crypto; roadmap announced in nav but not present.
 - **Steal:** persistent transforming anchor object, prompt-examples hero, chapter-per-screen funnel, one accent system (rainbow) disciplined to borders/rim-light. **Avoid:** catalog fatigue, carousel repetition, performance cost.
 
-## meet48.com — super-3D city entry on scroll *(pending verification)*
+## meet48.com — scroll = pilot camera; pre-rendered city flythrough
 
-- **Status:** study pending when this catalog was written. Owner's description: heavy 3D; as you scroll you enter a city.
-- **Hypothesis (labeled, unverified):** a pinned WebGL canvas where scroll position drives a camera dolly/flythrough into a 3D city, with HTML sections fading over it. Alternatives: pre-rendered image sequence scrubbed by scroll. Verify live — check loading behavior, whether the scene reacts to pointer, and performance — before citing.
-- **Steal (once verified):** camera-as-scroll for world-entry. **Budget warning:** this class of site is the heaviest; mobile fallback is mandatory.
+- **Mechanism (verified):** not real-time WebGL — a **pre-rendered sequence scrubbed by scroll** on a pinned fullscreen canvas/video. Evidence: baked motion blur and bokeh, compression artifacts, frame frozen when idle. Scroll position pilots the camera through one continuous flight.
+- **Flight sequence:** wireframe blueprint city → colored aerial city → street level → tower orbit → chrome stage interior → pink flash wipe → ring portal → diagrams → zenith flower → blur behind team section. The wireframe→render transition is the metaphor: blueprint becomes world.
+- **Teaches:** weakly. Content is not anchored to districts/places in the city; text simply swaps over the flight, so scrolling shows spectacle more than it builds understanding of the project.
+- **Weak/heavy:** ~60–70s loading, stuck around 18% — the heaviest entry in this catalog. Generic Web3 vocabulary, illegible diagram section, long-flight fatigue, low-contrast text over bright scenes.
+- **Steal:** scroll-as-pilot-camera; wireframe→render as opening metaphor; pre-rendered scrub when real-time 3D quality is unreachable in browser (accepting weight). **Avoid:** minute-long loading, unanchored content, flight longer than the information it carries. Mobile fallback and a skip/short version are mandatory if borrowing this class.
 
 ## overflow.sui.io — color discipline: many hues, each with a job
 

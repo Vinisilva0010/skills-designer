@@ -25,7 +25,7 @@ If the user already answered these in their description, do not re-ask. State yo
 Pick exactly one signature; everything else supports it.
 
 - **One object morphs without a cut** (b3.fun) → when the logo/product can transform through the story: mark → product → system → diagram. Best for serious crypto/AI with a strong mark.
-- **Continuous camera flight through one world** (messier.app; meet48 hypothesis) → when the project is an ecosystem/universe with many parts that need one space. Beware empty transitions and identical parts.
+- **Continuous camera flight through one world** (messier.app; meet48 pre-rendered flythrough) → when the project is an ecosystem/universe with many parts that need one space. Beware empty transitions and identical parts.
 - **Persistent central object transforming per chapter** (chaingpt.org) → when there is a catalog of products/features to teach in funnel order: promise → credibility → catalog → cases → architecture → price → token/CTA → FAQ.
 - **Brand shape as actor on a pinned timeline** (superverse.co) → when the logo shape is distinctive enough to split, mask video, multiply, and reunite.
 - **Mascot reenacted everywhere** (buildon.online) → playful/meme/game projects. One mascot, infinite situations; humor is visual, copy stays straight.

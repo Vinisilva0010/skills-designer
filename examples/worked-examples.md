@@ -68,3 +68,13 @@ Web services live only on `/web-services`, with its own lighter treatment — ne
 **Color jobs:** dark neutral field; mascot color pops; card fields each one hue (overflow area discipline inside playful register); neon accent confined to stickers/seals, never glow system.
 
 **Libraries:** Motion, React Bits (one component), Magic UI (one restyled dock or marquee maximum). Performance: mascot images optimized, horizontal strip capped, mobile fallback designed.
+
+## Rejected example — skills-designer site by Gemini (2026-12-30) — named failure, do not repeat
+
+**Brief:** site for this very skill, given only the repo link + project description (the honest test: the skill must hold by itself, no rules pasted in the prompt).
+
+**What was delivered:** dark slate + orange in 6 of 7 chapters; split SaaS hero (pill + H1 + chips + 2 CTAs + static media card) with no 3D protagonist in the first fold; "3D" = thin copper rings + small translucent polyhedra, faint, fixed, behind opaque panels; scroll = vertical translation over that backdrop; effects named in eyebrows, not executed — pinned scrub was a manual slider, horizontal climax was an overflow-x strip with arrows, sheet slide imperceptible; catalog as cards everywhere (11 sites as uniform dark cards, libraries as a literal half-empty 3×3 bento, nested panels); only 4 renders recycled across 11 references.
+
+**Declared score:** 6/6 PASS. **Real score:** ~1 pass, 4 partial, 1 fail.
+
+**Why it is in this file:** the failure was not only visual, it was evidentiary — the builder graded itself with labels instead of looking at the screen. It produced SKILL.md §0 g–l and §0.5 (anti-lying gate, 3D quality bar, cards/bento ban including catalog content, dark-area discipline, image honesty, split-hero ban). Any future build resembling this one — dark cards, primitive background 3D, named-not-executed effects, self-awarded PASS — is rejected on sight, whoever built it.

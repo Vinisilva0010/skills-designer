@@ -6,7 +6,7 @@ The core lesson behind this repo: **each scroll should be a different scene, and
 
 ## ⚠️ Warning — paste the demand, not just the link
 
-Handing an agent this repo link alone is **not enough**: tested live, a builder given only the link produced a simple editorial page with zero 3D, no images, and one moderate scroll section — the exact opposite of the references in this catalog. The skill now opens with a **Minimum Spectacle Gate** (real 3D or camera flight, a different named effect in every scroll chapter, rich imagery, signature in the first screen, funnel teaching) and a self-rejection checklist the builder must print. Use the copy-paste prompt below so the gate is forced, not hoped for:
+Handing an agent this repo link alone is **not enough**: tested live twice on 2026-12-30, a builder given only the link first produced a simple editorial page with zero 3D and no images, then — after the gate was added — a dark card/bento page with primitive background 3D that declared itself 6/6 PASS while the screen contradicted it (see the named rejected example in `examples/worked-examples.md`). The skill now carries an anti-lying gate (§0.5): evidence per claim, label test, screenshot test, no self-awarded PASS seals. The skill now opens with a **Minimum Spectacle Gate** (real 3D or camera flight, a different named effect in every scroll chapter, rich imagery, signature in the first screen, funnel teaching) and a self-rejection checklist the builder must print. Use the copy-paste prompt below so the gate is forced, not hoped for:
 
 ```text
 Use the skill in this repo: https://github.com/Vinisilva0010/skills-designer
@@ -27,7 +27,11 @@ Non-negotiable, from the skill's Minimum Spectacle Gate:
 
 Build order: first show me the scroll map table (chapter → teaches → effect →
 3D/image asset → color job), then assets, then code. Before delivering, print
-the self-rejection checklist from SKILL.md §0.3 with evidence. If any answer is
+the self-rejection checklist from SKILL.md §0.3 with visible evidence per line
+(screenshot/scroll description — naming an effect is not executing it; no PASS
+seals the screen contradicts). No cards/bento anywhere including catalog
+content, no majority-dark chapters, no split SaaS hero, no primitive-soup
+background 3D, no recycled renders. If any answer is
 no, rebuild — do not deliver simple and call it tasteful.
 ```
 

@@ -2,7 +2,11 @@
 
 Three projects, three different answers from the same catalog. Notice: signature first, two borrowed effects maximum, colors by job, sequence = funnel.
 
-## Example 1 — Zanvexis (serious crypto/AI studio)
+**These examples are proof of the bar, not templates to copy (SKILL.md §0.4).** Each identity below belongs to its project alone. A new project — even in the same row of `choosing.md` — must state its own fingerprint (material / metaphor / central object / palette / sequence) and verify it matches none of these examples, no catalog site, and no site already built with this skill. Same quality/spectacle bar, different identity every time. If the concept reads as "example 1 but for X", start over.
+
+## Example 1 — Zanvexis (serious crypto/AI studio) — identity locked to Zanvexis
+
+**Approved build (2026-12-30):** Option A was built and approved as the best site made with this skill so far — brass core + crystal central object morphing proposal → inspection → decision → proof. **That fingerprint is Zanvexis property (§0.4).** Never reuse the brass-crystal object, material pairing, palette, or morph sequence for another project, recolored or not. A site for Aporia, for instance, must change totally — own material, metaphor, object, palette, sequence — at this same bar.
 
 **Intake:** Studio selling crypto + AI-agent services. Serious. Conversion: qualified contact. Assets: live client systems, public tools, proof numbers. Rule: first screen sells the studio and services, never projects; main site crypto+AI only, web services only on `/web-services`.
 

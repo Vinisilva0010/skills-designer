@@ -20,6 +20,7 @@ b. **Every scroll chapter has a DIFFERENT named effect** from `references/effect
 c. **Rich imagery and material.** 3D models, generated/rendered images, video masks, photographic or rendered textures — the page must look made of stuff, not of text. Text + SVG lines + grid **FAILS**. No photos/images at all **FAILS**.
 d. **Signature visible in the first screen.** The 3D object / world / actor is already there, moving or ready to transform, above the fold — not promised three sections down.
 e. **Funnel teaching.** Scrolling teaches the project chapter by chapter (promise → proof → mechanism → catalog → offer), each chapter answering one question. Decorative spectacle that teaches nothing also fails.
+f. **Identity uniqueness.** The site's identity fingerprint — material, metaphor, central object, palette, and effect sequence — belongs to this project alone. Same quality/spectacle bar as every approved example, **different identity every time**. Reusing a previous site's look, mechanism, material, palette, or sequence for a new project **FAILS**, however good that site was. See §0.4.
 
 If your environment cannot do WebGL (e.g. a canvas/sandbox with no 3D runtime), you must say so explicitly, then deliver the strongest film substitute it *can* do — image-sequence scrub, video-mask actor, generated-image parallax diorama — and name what is missing. Silently downgrading to SVG and presenting it as done is the exact failure this gate exists to prevent.
 
@@ -32,12 +33,13 @@ If your environment cannot do WebGL (e.g. a canvas/sandbox with no 3D runtime), 
 - Illustrative/invented metrics, fake proof numbers, placeholder stats.
 - One dark "mechanism" section with a progress bar as the only scroll effect.
 - Choosing the easiest reference (nullmask restraint, overflow grid) because it is buildable in an afternoon, when the brief asked for 3D, images, and an effect in every scroll. Nullmask/overflow discipline may *support* a spectacular build; they may not *replace* it unless the project is literally privacy-stealth or an info-dense event page **and** the user asked for restraint.
+- **Cloning an approved identity.** Copying a previous project's material/metaphor/object/palette/sequence — or any catalog site's identity verbatim — because it already worked once. Approved examples are proof of the bar, not templates to re-skin (§0.4).
 
 ### 0.2 Build order — scroll map before code
 
 No code before the scroll map exists in your output. In order:
 
-1. **Scroll map table** — one row per chapter: `chapter → what it teaches → named effect (from effects.md) → 3D/image/video asset → color job`. Every row's effect must differ from the row above. If you cannot fill the asset column with real 3D/images/video, stop and fix the concept — do not proceed to code.
+1. **Identity fingerprint + scroll map table** — first state this project's own fingerprint (§0.4): material / metaphor / central object / palette / sequence, and verify it matches no previous site or example. Then the scroll map, one row per chapter: `chapter → what it teaches → named effect (from effects.md) → 3D/image/video asset → color job`. Every row's effect must differ from the row above. If you cannot fill the asset column with real 3D/images/video, stop and fix the concept — do not proceed to code.
 2. **Assets** — build/generate/source the 3D models, rendered images, or video the map demands.
 3. **Code** — implement chapter by chapter against the map.
 4. **Self-rejection checklist** (§0.3), printed in your delivery message.
@@ -52,9 +54,22 @@ Answer each with evidence (scene name / screenshot), not vibes:
 - [ ] Does every scroll chapter use a different named effect? List them in order.
 - [ ] Rich imagery/material present (models, rendered/generated images, video)? Count the assets.
 - [ ] Does scrolling teach the project in funnel order, chapter by chapter?
+- [ ] Identity fingerprint stated and verified different from every previous site/example (§0.4)? Name what changed: material, metaphor, object, palette, sequence.
 - [ ] Zero forbidden easy paths (§0.1)?
 
 **If any answer is no: rebuild. Do not deliver, do not explain why simple is better, do not call restraint a feature.** The user asked for spectacle with meaning; deliver that or state plainly what your environment blocked and what you substituted.
+
+### 0.4 Identity uniqueness — same bar, different identity, every project
+
+This skill's power is holding the same quality/spectacle bar while inventing a **new identity per project**. An identity that won approval for one project is spent: it belongs to that project and may not be reused, re-skinned, or "adapted" for another.
+
+**The fingerprint check (before building, printed in your output):** state the project's own five-part fingerprint — **material, metaphor, central object, palette, effect sequence** — then verify each part against (1) every worked example in `examples/worked-examples.md`, (2) every catalog site in `references/sites.md`, and (3) any site already built with this skill. If a visitor could mistake the new site for a previous one with the logo swapped, it is rejected: change the material and metaphor first, then the object, palette, and sequence follow.
+
+**Locked example — Zanvexis only.** The approved Zanvexis identity (2026-12-30, best site built with this skill so far): brass core + crystal central object morphing proposal → inspection → decision → proof, with its palette and chapter sequence. That fingerprint is **Zanvexis property**. Never reuse the brass-crystal object, its material pairing, its palette, or its morph sequence for any other project — not for a similar studio, not for a product, not "with different colors". Recoloring a spent identity is still cloning it.
+
+**Worked contrast:** a site for Aporia (non-custodial trust layer for AI agents) must change **totally** — different material, different metaphor drawn from how Aporia itself works, different central object, different palette, different sequence. It must clear the same §0 gate at the same bar; it must not look like Zanvexis, or like messier/chaingpt/b3/catizen, or like any example in this skill. If your Aporia concept could be described as "the Zanvexis site but for Aporia", start over.
+
+**Examples are proof of the bar, not templates.** Worked examples and catalog sites teach mechanisms and quality level. Copying their identity verbatim — material, object, palette, sequence, layout — is a forbidden easy path (§0.1), same as SVG-only. Mechanisms transfer; identities do not.
 
 ## 1. Intake — ask (or infer and state) before designing
 
@@ -88,6 +103,7 @@ Then sequence the scenes as a funnel that teaches: promise with examples of use 
 - Recolor by **color jobs**, never by taste alone: neutrals carry structure/text; one section color marks chapters; object colors stay confined to small shapes or one field at a time. Many hues coexist only with same saturation/lightness family, a universal outline/grid glue, and discipline of area (overflow rule).
 - Change the effect sequence to fit the project's funnel; do not copy a reference's section order blindly.
 - Never copy assets, branding, mascots, copy, or layouts pixel-for-pixel. Mechanisms only.
+- Never reuse a previous project's identity fingerprint (material/metaphor/object/palette/sequence) — §0.4. The Zanvexis brass-crystal identity is Zanvexis only.
 - If two references' hero effects appear on one page, it is a template collage. Cut one.
 
 ## 4. Art direction — mandatory, written before code

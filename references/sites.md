@@ -10,10 +10,13 @@ Studied by scrolling each site end to end, slowly, desktop. Mechanisms only — 
 - **Weak:** ~1.5 screens of empty warp transition; nine identical orbs (products indistinguishable, labels tiny/cut behind title); product detail hides behind clicks; second half abandons the cosmic language for generic diagram/logo cloud/feed/sitemap; pinned sections so long scrolling feels unresponsive.
 - **Steal:** one continuous space, no section cuts; protagonist object becomes the map's center; HUD/side-nav as chapter marker. **Avoid:** empty breaths, identical parts, finishing generic.
 
-## metropolisworld.io — 3D/image scroll, different effect per scroll *(pending verification)*
+## metropolisworld.io — modular parallax collage, not scrollytelling
 
-- **Status:** study was still running when this catalog was written. Known only from the owner's description: 3D with imagery, each scroll a different effect.
-- **Do not invent details.** Verify live before citing mechanism, palette, or weaknesses; then replace this entry.
+- **Mechanism:** no true continuous scrollytelling — no long pinned section, no camera traveling one 3D scene, no frame sequence, no scroll-driven horizontal. Instead one modular parallax collage repeated ~8×: a large rounded media card on a near-black green background, a giant uppercase title sandwiching the card (part behind it, part in front), and a foreground object leaking out of the card (cubes, cards, rings, coin, asteroid) moving at a different speed. Titles reveal letter/word by letter, rising through a mask with skew. Between sections, a huge black void (40–50% of the screen). Loop videos and marquees run on their own; scroll is smooth and damped (Lenis-like).
+- **Strongest scene:** Marketplace — 3D textured cubes and golden low-poly spheres floating in front of a sunset city card; the swarm rises and rotates faster than the card behind it.
+- **Material/palette/type:** near-black green field, rounded media cards, giant uppercase display type split across depth layers; identity comes from the foreground objects' art direction plus the typographic sandwich, not from scroll mechanics — common parallax, well executed.
+- **Weak/heavy:** preloader of 40s–1min, black first paint, visible Lorem ipsum, white title on light sky, text covered by cubes, noisy partner logo wall, template footer, canvas sometimes black.
+- **Steal:** title-sandwich depth (type behind + in front of media), one leaking foreground object per section at its own speed, masked skew reveal. **Avoid:** void breaths between sections, preloader debt, placeholder copy shipping.
 
 ## superverse.co — brand ribbon as actor on one pinned timeline
 

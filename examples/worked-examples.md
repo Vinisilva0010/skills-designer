@@ -92,3 +92,18 @@ Web services live only on `/web-services`, with its own lighter treatment — ne
 **What was delivered:** horrible code-modeled 3D assembled from geometric forms, simple scroll effects, identity/effects copied from another site, flat simple background. Colors and type had something; everything structural was trash. Owner's verdict, with screenshots of Metropolis/ChainGPT/Sui Overflow/Super as the bar: those actors are renders, every scroll needs a different perceptible effect, five sites from this skill must differ in everything, background must live per chapter or as one strong continuous world, rich image cards are welcome, and everything is born from the project theme.
 
 **Why it is in this file:** it proved the old wording still let a builder hear "premium bespoke 3D" as "model something nicer in Three.js". Code only produces geometric form. Hence the hardened core: SKILL.md §0 a/p forbid code-modeled actors outright (render, sequence, video, rendered states only; declare and source renders if generation is unavailable), §0 h mandates the living background, §0 b/f ban copied identity/effects, §0 i welcomes rich rendered image cards while banning generic text cards/bento.
+
+## Approved proof — marble bust, Metropolis recipe (2026-12-31) — the ruler
+
+**Brief:** owner demanded the real Metropolis way after rejecting code-modeled builds; the site was inspected live first (head/coin = artist `.glb` models in Three.js + GSAP, hero = rendered looping MP4, cards = rich WebP renders, no drag rotation — scroll directs everything).
+
+**What was built:** one proof page — a marble bust artist model (Poly Haven CC0 `.gltf`, 2K textures) loaded with Three.js, giant typography over the model, living dust background, scroll directing the camera in four chapters (front → close on the face → around to the back, real 360° by camera → low-angle hero), nobody dragging to rotate.
+
+**Owner verdict:** approved — "agora tu acertou no que eu quero", then generalized: every component and effect works this way now (not the head itself; the way of making), super-realistic standard in every chapter, premium cards, premium background, everything premium in the skill (SKILL.md §0 a, h, i, p, q). This build is the quality ruler for actor detail/textures and camera choreography. Its identity (marble bust) is spent as an example — copy the recipe and standard, never the bust for another project (§0.4).
+
+## Rejected examples — 2026-12-31, same day, named so they never repeat
+
+- **Dark forge portfolio:** invented metaphor (forge, embers, molten iron) for an AI/blockchain engineer, dark page, meaningless imagery, zero real 3D. Owner: "tu fez um currículo para um ferreiro?" Lesson: metaphor is born from the project's real theme; dark is not premium; the owner hates dark sites.
+- **10 geometric variations:** ten code-modeled shape-objects (box robot, cylinder coin, box shield…). Owner: geometric-form trash, nothing like the screenshots. Lesson: code only makes geometric form; actor = artist model/render (§0 a).
+- **Simple robot + three companions:** code-assembled, then simple models, drag-to-rotate. Owner: still not the screenshots' standard. Lesson: low-poly toy models and drag-to-spin fail; super-realistic artist model + scroll-directed camera is the bar (§0 a, p).
+- **Improved portfolio, simple cards + background:** recipe direction right, but simple cards and a non-premium background. Owner: "cards também não quero esses simples… nem esse fundo… quero tudo premium na skill." Lesson: premium is a floor for every component (§0 q) — hero quality does not excuse simple cards or a flat/gradient field.

@@ -6,10 +6,10 @@ One signature effect per site; at most two supporting effects borrowed. Every ef
 Section stays fixed; scroll progress scrubs a scene timeline (superverse, chaingpt chapters, b3 canvas). **Use when** one actor/object must transform through several states. **Watch:** pin length — long pins with empty breaths feel unresponsive; always show progress or chapter marker; make it reversible.
 
 ## Camera dolly / flythrough
-Scroll drives a camera through a 3D world: zoom into a galaxy (messier), enter a city (meet48 — verified pre-rendered sequence scrubbed by scroll, not real-time WebGL), zoom through a chip (b3). **Use when** the project is a world/ecosystem with spatial parts. **Watch:** heaviest class; cap DPR, pause offscreen, mobile fallback, never let text become illegible over bright scenes.
+Scroll drives a camera through a 3D world: zoom into a galaxy (messier), enter a city (meet48 — verified pre-rendered sequence scrubbed by scroll, not real-time WebGL), zoom through a chip (b3). **Use when** the project is a world/ecosystem with spatial parts. The world must be a specific place (island diorama, city, galaxy — §0 p), not abstract shapes in fog. **Watch:** heaviest class; cap DPR, pause offscreen, mobile fallback, never let text become illegible over bright scenes.
 
 ## Morph one object
-A single object transforms without cuts through the story: sphere → logo → extruded block → server → orbit (b3); black hole → orbital center (messier); robot → cube faces → coin (chaingpt). **Use when** logo/product shape is strong. The freeze-into-diagram ending (animation stops, becomes labeled infographic) is the payoff — plan it.
+A single object transforms without cuts through the story: sphere → logo → extruded block → server → orbit (b3); black hole → orbital center (messier); robot → cube faces → coin (chaingpt). **Use when** logo/product shape is strong. The morphing object must be bespoke and recognizable (robot, server body, part, character — SKILL.md §0 p); morphing generic rings/crystal/prism through chapters is still generic geometry and fails. The freeze-into-diagram ending (animation stops, becomes labeled infographic) is the payoff — plan it.
 
 ## Mask / clip reveal
 Shape acts as window: logo layer widens into video mask (superverse), keyhole interior fragments into mask drawing (nullmask), image revealed by clip on scroll (buildon keywords). **Use when** revealing hidden content is the product metaphor (privacy, inside the product, gameplay).

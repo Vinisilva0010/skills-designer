@@ -1,15 +1,24 @@
 # Effect Vocabulary — What Each Effect Is and When to Use It
 
-One signature effect per site; at most two supporting effects borrowed. Every effect must teach or mark a chapter — if it only decorates, cut it.
+One signature effect per site; at most two supporting effects borrowed. Every effect must teach or mark a chapter — if it only decorates, cut it. Every chapter's effect must differ from its neighbors and be perceptible without reading its label (SKILL.md §0 b). All effects below choreograph **renders** (generated/rendered imagery, sequences, video); none of them means modeling the actor from code primitives (SKILL.md §0 a, p), and every chapter sits on a living background (§0 h).
 
 ## Pinned timeline scrub
 Section stays fixed; scroll progress scrubs a scene timeline (superverse, chaingpt chapters, b3 canvas). **Use when** one actor/object must transform through several states. **Watch:** pin length — long pins with empty breaths feel unresponsive; always show progress or chapter marker; make it reversible.
 
-## Camera dolly / flythrough
-Scroll drives a camera through a 3D world: zoom into a galaxy (messier), enter a city (meet48 — verified pre-rendered sequence scrubbed by scroll, not real-time WebGL), zoom through a chip (b3). **Use when** the project is a world/ecosystem with spatial parts. **Watch:** heaviest class; cap DPR, pause offscreen, mobile fallback, never let text become illegible over bright scenes.
+## Render-sequence / video scrub (camera dolly / flythrough)
+Scroll scrubs a pre-rendered image sequence or video: zoom into a galaxy (messier), fly into a rendered city (meet48 — verified pre-rendered sequence scrubbed by scroll), zoom through a chip (b3), dive toward a rendered actor/world. This is the normal way to get a world actor: render the flight first, then let scroll pilot it. **Use when** the project is a world/ecosystem with spatial parts, or one actor must be approached/orbited/entered. The world must be a specific rendered place (island diorama, city, galaxy — §0 p), not abstract shapes in fog and not code-modeled geometry. **Watch:** heaviest class; poster first frame (never black), cap frames/DPR, pause offscreen, lighter mobile sequence, never let text become illegible over bright scenes.
 
-## Morph one object
-A single object transforms without cuts through the story: sphere → logo → extruded block → server → orbit (b3); black hole → orbital center (messier); robot → cube faces → coin (chaingpt). **Use when** logo/product shape is strong. The freeze-into-diagram ending (animation stops, becomes labeled infographic) is the payoff — plan it.
+## Rendered actor state change
+One rendered actor shown in successive rendered states, crossfaded/masked/scrubbed by scroll: robot → cube → coin (chaingpt), logo → block → server body (b3), stone head → coin → city (metropolis chapters). **Use when** one character/object carries the funnel. Each state is its own render with material/lighting baked in; code choreographs the transition. **Watch:** states must read as the same actor transforming, not a slideshow of unrelated images; keep one state per chapter question.
+
+## Living background — per-chapter field or continuous world
+Either each chapter gets its own background with its own effect (rendered environment, animated theme field, scrubbed backdrop sequence), or one strong background runs through the whole site and visibly transforms with scroll (messier universe, superverse color interpolation, meet48 flight). **Mandatory in one of the two forms** (SKILL.md §0 h): flat solid color, simple gradient, or static backdrop behind every chapter fails. The background is born from the project theme, same as the actor. **Watch:** background must stay calm where text sits (§0 o) — living does not mean busy behind type.
+
+## Rich image cards / floating rendered objects
+Cards whose faces are rich rendered scenes/illustrations, tilted, floating, parallaxing at different depths/speeds (Metropolis illustrated cards + art cubes + phase cards; buildon meme cards; portrait tiles). **Use when** the project is a catalog/gallery/event/playful world. Welcome per SKILL.md §0 i. **Watch:** the ban is generic text cards/bento of text boxes and stacked dark cards — if removing the image leaves a title + two lines, it was a text card and fails.
+
+## Morph one rendered actor
+A single rendered actor transforms without cuts through the story via rendered states: sphere → logo → extruded block → server → orbit (b3); black hole → orbital center (messier); robot → cube faces → coin (chaingpt). **Use when** logo/product/character shape is strong. The actor must be bespoke and recognizable (robot, server body, part, character — SKILL.md §0 p); morphing code-modeled generic rings/crystal/prism through chapters is still generic geometry and fails. The freeze-into-diagram ending (animation stops, becomes labeled infographic) is the payoff — plan it.
 
 ## Mask / clip reveal
 Shape acts as window: logo layer widens into video mask (superverse), keyhole interior fragments into mask drawing (nullmask), image revealed by clip on scroll (buildon keywords). **Use when** revealing hidden content is the product metaphor (privacy, inside the product, gameplay).
@@ -39,7 +48,7 @@ Products as bodies on rings around a center (messier, b3 rails). **Use when** ec
 Circuit lines draw themselves with scroll, pulses travel them, nodes light in order (messier economy, nullmask cable pulse). **Use to** teach flow: money, data, verification. End state must be a readable diagram, not decoration.
 
 ## Parallax layers
-Layers move at different speeds: starfields, partner bubbles, letter collage (b3 architects), mascot cards. **Use for** depth in one scene. **Watch:** bubbles/letters passing over text; motion sickness; reduced-motion.
+Rendered layers move at different speeds: starfields, orbiting icons (Super), art cubes/cards leaking from a media card (Metropolis), letter collage (b3 architects), mascot cards. **Use for** depth in one scene. **Watch:** bubbles/letters passing over text; motion sickness; reduced-motion.
 
 ## Text outline / filled alternation
 Giant type alternating solid and outline, sometimes over video (superverse "SUPER", chaingpt titles, buildon marquees). **Use for** chapter titles and emphasis hierarchy. **Watch:** outline over busy backgrounds dies; keep one filled anchor per screen.

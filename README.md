@@ -4,9 +4,11 @@ A reusable design skill for anyone building a website with an AI agent (Claude, 
 
 The core lesson behind this repo: **each scroll should be a different scene, and scrolling should teach the project.** Effect for effect's sake is banned. Every scene answers one question about the project, in funnel order.
 
+**The production lesson (2026-12-31, third failed builder test): the reference sites do not model 3D with code.** Their cities, robots, coins, keys, and worlds are rendered imagery — renders, image sequences, video — scrubbed and transformed by scroll. Code only assembles geometric primitives, so any builder told to model the actor ships generic rings/crystals/shapes. This skill therefore forbids code-modeled actors: the protagonist is a render born from the project's theme, over a living background (per-chapter effects or one continuous transforming world), with a different perceptible effect per scroll. Rich rendered image cards are welcome; generic text cards/bento are not.
+
 ## ⚠️ Warning — paste the demand, not just the link
 
-Handing an agent this repo link alone is **not enough**: tested live twice on 2026-12-30, a builder given only the link first produced a simple editorial page with zero 3D and no images, then — after the gate was added — a dark card/bento page with primitive background 3D that declared itself 6/6 PASS while the screen contradicted it (see the named rejected example in `examples/worked-examples.md`). The skill now carries an anti-lying gate (§0.5): evidence per claim, label test, screenshot test, no self-awarded PASS seals. The skill now opens with a **Minimum Spectacle Gate** (real 3D or camera flight, a different named effect in every scroll chapter, rich imagery, signature in the first screen, funnel teaching) and a self-rejection checklist the builder must print. Use the copy-paste prompt below so the gate is forced, not hoped for:
+Handing an agent this repo link alone is **not enough**: tested live twice on 2026-12-30, a builder given only the link first produced a simple editorial page with zero 3D and no images, then — after the gate was added — a dark card/bento page with primitive background 3D that declared itself 6/6 PASS while the screen contradicted it (see the named rejected example in `examples/worked-examples.md`). The skill now carries an anti-lying gate (§0.5): evidence per claim, label test, screenshot test, no self-awarded PASS seals. The skill now opens with a **Minimum Spectacle Gate** (rendered actor scrubbed by scroll — never code-modeled geometry — living background, a different perceptible effect in every scroll chapter, rich rendered imagery, signature in the first screen, funnel teaching) and a self-rejection checklist the builder must print. Use the copy-paste prompt below so the gate is forced, not hoped for:
 
 ```text
 Use the skill in this repo: https://github.com/Vinisilva0010/skills-designer
@@ -15,23 +17,26 @@ Read SKILL.md and all references before proposing anything.
 My project: [name + what it is + who it is for + what the visitor should do]
 
 Non-negotiable, from the skill's Minimum Spectacle Gate:
-- Real 3D (WebGL/Three.js) OR a pre-rendered/image-sequence camera flight OR a
-  persistent central object transforming per chapter. SVG-only FAILS.
-- Every scroll chapter a DIFFERENT named effect from references/effects.md.
-- Rich imagery/material: 3D models, rendered/generated images, video masks.
-  Text + SVG + grid FAILS. No images FAILS.
+- Rendered actor: generated/rendered imagery, image-sequence or video scrubbed
+  by scroll, or rendered states transforming per chapter. Modeling the actor
+  from code primitives (Three.js shapes) FAILS. SVG-only FAILS.
+- Living background: per-chapter background effect OR one continuous
+  transforming world. Flat/static background FAILS.
+- Every scroll chapter a DIFFERENT effect from references/effects.md,
+  perceptible without reading its label.
+- Rich rendered imagery/material born from the project theme.
+  Text + SVG + grid FAILS. No rendered imagery FAILS.
 - Signature visible and alive in the first screen.
 - Scrolling teaches the project in funnel order.
 - No editorial numbered chapters, no hero→sections→form skeleton, no declaring
   "0 WebGL" as a virtue, no invented metrics.
 
 Build order: first show me the scroll map table (chapter → teaches → effect →
-3D/image asset → color job), then assets, then code. Before delivering, print
+rendered asset + how made → living background → color job), then assets, then code. Before delivering, print
 the self-rejection checklist from SKILL.md §0.3 with visible evidence per line
 (screenshot/scroll description — naming an effect is not executing it; no PASS
-seals the screen contradicts). No cards/bento anywhere including catalog
-content, no majority-dark chapters, no split SaaS hero, no primitive-soup
-background 3D, no recycled renders. If any answer is
+seals the screen contradicts). No generic text cards/bento (rich rendered image cards welcome), no majority-dark chapters, no split SaaS hero, no code-modeled
+geometry, no flat background, no recycled renders, no copied identity/effects. If any answer is
 no, rebuild — do not deliver simple and call it tasteful.
 ```
 
@@ -57,14 +62,14 @@ no, rebuild — do not deliver simple and call it tasteful.
 ## Reference sites at a glance
 
 - **messier.app** — continuous camera flight through one cosmic universe; token becomes the sun of the orbital product map.
-- **metropolisworld.io** — modular parallax collage repeated ~8×: giant title sandwiching a media card, foreground object leaking out at its own speed; identity from object art direction, not scroll mechanics.
+- **metropolisworld.io** — rendered world collage: giant rendered city/stone head/$CLAY coin in media cards, art cubes and illustrated cards leaking out at their own speed, giant title sandwiching depth layers.
 - **superverse.co** — one pinned timeline; the brand ribbon is the actor (outline → fill → split → video mask → triplicate → reunite).
 - **buildon.online** — playful: one mascot reenacted everywhere, drag strip, marquees, one horizontal-scroll climax.
-- **chaingpt.org** — persistent central 3D object transforming per chapter; scroll teaches in funnel order.
+- **chaingpt.org** — persistent rendered robot actor transforming through rendered states (robot → cube → coin) per chapter; scroll teaches in funnel order.
 - **meet48.com** — scroll pilots a camera through a pre-rendered city flythrough (wireframe blueprint → rendered city); spectacular, very heavy.
-- **overflow.sui.io** — color discipline: many hues coexist because each color has one job and a limited area.
+- **overflow.sui.io** — color discipline + rendered colored keys floating over graph paper: many hues coexist because each color has one job and a limited area.
 - **b3.fun** — one object morphs without a cut: sphere → logo → extruded block → server body → orbit rails → loop diagram.
-- **catizen.ai** — real-time WebGL island diorama; scroll scrubs one camera trajectory through ~8 stops, each product is a building, panel color inherits the building.
+- **catizen.ai** — rendered island diorama world; scroll scrubs one camera trajectory through ~8 stops, each product is a building, panel color inherits the building.
 - **nullmask.io** — everything code-drawn (SVG/CSS/canvas, zero HTML images): keyhole reveal, lime pulse, spotlight finale.
 
 ## Real vs. mock

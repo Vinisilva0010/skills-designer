@@ -4,7 +4,7 @@ A reusable design skill for anyone building a website with an AI agent (Claude, 
 
 The core lesson behind this repo: **each scroll should be a different scene, and scrolling should teach the project.** Effect for effect's sake is banned. Every scene answers one question about the project, in funnel order.
 
-**The production lesson — the Metropolis recipe, verified live 2026-12-31 and owner-approved the same day.** Metropolis's stone head and coin are ready-made artist `.glb` models loaded with Three.js, its hero city is a pre-rendered looping video, its cards are rich rendered images — and nobody drags to rotate: **scroll directs the camera** (front → close → back → low hero), giant typography over the model. Code only assembles geometric primitives, so any builder told to model the actor ships generic rings/crystals/shapes; a simple/low-poly toy model is also below the bar. This skill therefore mandates, for **every component**: super-realistic artist model (`.glb`/`.gltf`, real textures, e.g. Poly Haven CC0) or render born from the project's theme, scroll-directed camera, premium living background (per-chapter effects with material/depth or one continuous transforming world — flat/gradient fails), premium rich-image cards floating/parallaxing (simple text cards fail), a different perceptible effect per scroll, identity unique per project. Approved ruler: the marble-bust proof built with this recipe on 2026-12-31.
+**The production lesson — the Metropolis recipe, verified live 2026-12-31 and owner-approved the same day.** Metropolis's stone head and coin are ready-made artist `.glb` models loaded with Three.js, its hero city is a pre-rendered looping video, its cards are rich rendered images — and nobody drags to rotate: **scroll directs the camera** (front → close → back → low hero), giant typography over the model. Code only assembles geometric primitives, so any builder told to model the actor ships generic rings/crystals/shapes; a simple/low-poly toy model is also below the bar. This skill therefore mandates, for **every component**: super-realistic artist model (`.glb`/`.gltf`, real textures, e.g. Poly Haven CC0) or render born from the project's theme, scroll-directed camera, premium living background (per-chapter effects with material/depth or one continuous transforming world — flat/gradient fails), premium rich-image cards floating/parallaxing (simple text cards fail), a different perceptible effect per scroll, identity unique per project. Two hard rules from the same day: **black/dark is forbidden as background/base/majority** (black only as punctual detail — text, line, outline; the field is light, vivid color well placed, premium light background with material; cinematic dark/dark fog/dark panels are trash, and a reference's dark palette never transfers), and **a realistic object with no meaning fails exactly like geometric form** (every actor is born from the project's theme and explains it in 3 seconds; swap the project name and the actor still works = fail — microscope/wheel rim/iron gate/chess/compass in an AI-agent/blockchain portfolio is the named rejection). Approved ruler: the marble-bust proof built with this recipe on 2026-12-31.
 
 ## ⚠️ Warning — paste the demand, not just the link
 
@@ -31,6 +31,14 @@ Non-negotiable, from the skill's Minimum Spectacle Gate:
   perceptible without reading its label.
 - Rich rendered imagery/material born from the project theme.
   Text + SVG + grid FAILS. No rendered imagery FAILS.
+- Color: light premium field with material, vivid color well placed.
+  Black/dark as background/base/majority in ANY chapter FAILS — black only
+  as punctual detail (text, line, outline). Cinematic dark, dark fog, and
+  dark panels FAIL. A reference site's dark palette never transfers.
+- Meaning: every actor/object is born from the project theme and explains
+  the project in 3 seconds. A beautiful random realistic object FAILS
+  exactly like geometric form. Swap test: rename the project to an
+  unrelated one — actor still works = FAIL.
 - Signature visible and alive in the first screen.
 - Scrolling teaches the project in funnel order.
 - No editorial numbered chapters, no hero→sections→form skeleton, no declaring
@@ -41,7 +49,7 @@ artist model/rendered asset + camera move → premium living background →
 premium cards → color job), then assets, then code. Before delivering, print
 the self-rejection checklist from SKILL.md §0.3 with visible evidence per line
 (screenshot/scroll description — naming an effect is not executing it; no PASS
-seals the screen contradicts). No simple/generic text cards/bento (premium rich rendered image cards only), no majority-dark chapters, no split SaaS hero, no code-modeled
+seals the screen contradicts). No simple/generic text cards/bento (premium rich rendered image cards only), no dark background/base/majority in any chapter (black only as text/line/outline), no meaningless realistic objects, no split SaaS hero, no code-modeled
 geometry, no toy models, no flat/gradient background, no recycled renders, no copied identity/effects, premium in EVERY component. If any answer is
 no, rebuild — do not deliver simple and call it tasteful.
 ```

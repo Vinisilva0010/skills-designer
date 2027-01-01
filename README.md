@@ -4,7 +4,7 @@ A reusable design skill for anyone building a website with an AI agent (Claude, 
 
 The core lesson behind this repo: **each scroll should be a different scene, and scrolling should teach the project.** Effect for effect's sake is banned. Every scene answers one question about the project, in funnel order.
 
-**The production lesson (2026-12-31, third failed builder test): the reference sites do not model 3D with code.** Their cities, robots, coins, keys, and worlds are rendered imagery — renders, image sequences, video — scrubbed and transformed by scroll. Code only assembles geometric primitives, so any builder told to model the actor ships generic rings/crystals/shapes. This skill therefore forbids code-modeled actors: the protagonist is a render born from the project's theme, over a living background (per-chapter effects or one continuous transforming world), with a different perceptible effect per scroll. Rich rendered image cards are welcome; generic text cards/bento are not.
+**The production lesson — the Metropolis recipe, verified live 2026-12-31 and owner-approved the same day.** Metropolis's stone head and coin are ready-made artist `.glb` models loaded with Three.js, its hero city is a pre-rendered looping video, its cards are rich rendered images — and nobody drags to rotate: **scroll directs the camera** (front → close → back → low hero), giant typography over the model. Code only assembles geometric primitives, so any builder told to model the actor ships generic rings/crystals/shapes; a simple/low-poly toy model is also below the bar. This skill therefore mandates, for **every component**: super-realistic artist model (`.glb`/`.gltf`, real textures, e.g. Poly Haven CC0) or render born from the project's theme, scroll-directed camera, premium living background (per-chapter effects with material/depth or one continuous transforming world — flat/gradient fails), premium rich-image cards floating/parallaxing (simple text cards fail), a different perceptible effect per scroll, identity unique per project. Approved ruler: the marble-bust proof built with this recipe on 2026-12-31.
 
 ## ⚠️ Warning — paste the demand, not just the link
 
@@ -17,11 +17,16 @@ Read SKILL.md and all references before proposing anything.
 My project: [name + what it is + who it is for + what the visitor should do]
 
 Non-negotiable, from the skill's Minimum Spectacle Gate:
-- Rendered actor: generated/rendered imagery, image-sequence or video scrubbed
-  by scroll, or rendered states transforming per chapter. Modeling the actor
-  from code primitives (Three.js shapes) FAILS. SVG-only FAILS.
-- Living background: per-chapter background effect OR one continuous
-  transforming world. Flat/static background FAILS.
+- Artist-model/render actor (Metropolis recipe): ready-made .glb/.gltf model
+  with real textures (e.g. Poly Haven CC0) loaded with Three.js, scroll
+  directing the camera chapter by chapter, giant type over the model; hero
+  may be rendered looping video. Modeling the actor/object from code
+  primitives FAILS. Simple/low-poly toy model FAILS. Drag-to-spin FAILS.
+  SVG-only FAILS.
+- Premium living background: per-chapter effect with material/depth OR one
+  continuous transforming world. Flat/gradient/plain-color background FAILS.
+- Premium cards only: rich rendered image/scene faces, floating/parallaxing.
+  Simple text cards FAIL.
 - Every scroll chapter a DIFFERENT effect from references/effects.md,
   perceptible without reading its label.
 - Rich rendered imagery/material born from the project theme.
@@ -32,11 +37,12 @@ Non-negotiable, from the skill's Minimum Spectacle Gate:
   "0 WebGL" as a virtue, no invented metrics.
 
 Build order: first show me the scroll map table (chapter → teaches → effect →
-rendered asset + how made → living background → color job), then assets, then code. Before delivering, print
+artist model/rendered asset + camera move → premium living background →
+premium cards → color job), then assets, then code. Before delivering, print
 the self-rejection checklist from SKILL.md §0.3 with visible evidence per line
 (screenshot/scroll description — naming an effect is not executing it; no PASS
-seals the screen contradicts). No generic text cards/bento (rich rendered image cards welcome), no majority-dark chapters, no split SaaS hero, no code-modeled
-geometry, no flat background, no recycled renders, no copied identity/effects. If any answer is
+seals the screen contradicts). No simple/generic text cards/bento (premium rich rendered image cards only), no majority-dark chapters, no split SaaS hero, no code-modeled
+geometry, no toy models, no flat/gradient background, no recycled renders, no copied identity/effects, premium in EVERY component. If any answer is
 no, rebuild — do not deliver simple and call it tasteful.
 ```
 
@@ -62,7 +68,7 @@ no, rebuild — do not deliver simple and call it tasteful.
 ## Reference sites at a glance
 
 - **messier.app** — continuous camera flight through one cosmic universe; token becomes the sun of the orbital product map.
-- **metropolisworld.io** — rendered world collage: giant rendered city/stone head/$CLAY coin in media cards, art cubes and illustrated cards leaking out at their own speed, giant title sandwiching depth layers.
+- **metropolisworld.io** — THE RECIPE (verified live 2026-12-31): artist `.glb` models (stone head, $CLAY coin) in Three.js + rendered looping hero video + premium rich-image cards/art cubes parallaxing, giant title sandwiching depth layers, scroll directs the camera, no drag rotation.
 - **superverse.co** — one pinned timeline; the brand ribbon is the actor (outline → fill → split → video mask → triplicate → reunite).
 - **buildon.online** — playful: one mascot reenacted everywhere, drag strip, marquees, one horizontal-scroll climax.
 - **chaingpt.org** — persistent rendered robot actor transforming through rendered states (robot → cube → coin) per chapter; scroll teaches in funnel order.
